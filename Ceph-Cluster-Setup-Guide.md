@@ -1,5 +1,3 @@
-# Ceph Cluster Setup Guide
-
 This guide provides step-by-step instructions for setting up a Ceph storage cluster using Cephadm. It automates the process of configuring and deploying various Ceph services, including Object Storage (RGW), File System (MDS), RBD Mirroring, and more.
 
 ## Prerequisites
