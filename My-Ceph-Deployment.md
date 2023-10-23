@@ -1,5 +1,3 @@
-# My Ceph Deployment
-
 This repository contains a series of scripts to set up a Ceph cluster using Docker Compose. The deployment is divided into three main steps:
 
 > ⚠️ **Warning: This setup is intended for development purposes and is not suitable for cephadm deployments in a production environment. Please use with caution and adapt it according to your specific use case.**
