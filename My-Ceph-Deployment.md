@@ -1,4 +1,3 @@
-Welcome to the ceph-docker-compose wiki!
 # My Ceph Deployment
 
 This repository contains a series of scripts to set up a Ceph cluster using Docker Compose. The deployment is divided into three main steps:
